@@ -180,3 +180,5 @@ macOS: `brew install opentofu` (any version from 1.10 on).
 1. Read the checkpoint you just failed. It says what you should see.
 2. Look up your error in the **Troubleshooting** table at the end of the guide.
 3. Ask in class, and bring the exact error message.
+
+Demo change: Sun Nov 29 18:21:27 +0530 2026
